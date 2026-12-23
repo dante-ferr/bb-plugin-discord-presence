@@ -3,7 +3,10 @@
   "version": "0.1.0",
   "type": "module",
   "keywords": [
-    "bb-plugin"
+    "bb-plugin",
+    "discord",
+    "rich-presence",
+    "vesktop"
   ],
   "engines": {
     "bb": ">=0.52",
@@ -11,7 +14,7 @@
   },
   "bb": {
     "name": "Discord Presence",
-    "description": "Show the current bb thread on Discord Rich Presence.",
+    "description": "Show whether bb is idle or running, and how many threads are active, on Discord.",
     "branding": {
       "icon": "MessageCircle"
     },
@@ -20,6 +23,9 @@
     "skills": [
       "skills"
     ]
+  },
+  "bbMarketplace": {
+    "category": "notifications"
   },
   "scripts": {
     "test": "vitest run",
